@@ -6,6 +6,11 @@ Description sommaire du projet et de votre interprétation du thème ainsi que
 la description en détail des règles et des données en lien avec votre concept
 de jeu.
 Forbiten planet puisse sont inspirations dans les premiers jeu vidéo d'arcade.  Les formes géométrique l'utilisation des lignes et l'utilisation de couleurs vives. Les jeu vidéo vecteurs.(donner quelques exemples).
+Inspirer par la peur du retour de la geurre froide et par la limitation graphiques. Les jeu darcade mettait en scéne des formes géométriques simple dans un contexte de guerre. 
+
+Dans forbitten planet le joueur ne peu pas tiré de projectile. Il se déplace dans l'espace,évite les énnemie et ramasse les objects bleu avec que cest dernier ne quitte lécran.
+
+Le but du jeu est de rester le plus longtemps en vie. Le joueur pert une vie quand on ennemie le touche ou que les cercles bleu ne quitte lécrant. Le joueur dispose au départ de 5 vie.
 
 ## Interactivité
 
@@ -25,10 +30,11 @@ Les bonus
 
 L'environnement
 
-La musiques
+La musiques :://music by Eric Skiff// http://ericskiff.com/music/
 
 
 ## Ressources
+Les polices de caractères
 Liste des ressources produites pour le projet (ex : image, animation, fichiers
 audio, etc) et citation des références pour les éléments que vous n’avez pas
 produit vous-même.
